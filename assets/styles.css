@@ -163,7 +163,7 @@ section { padding:72px 0; }
 .alt { background:var(--sc-low); }
 
 /* feature grid */
-.features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+.features { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
 .feature { background:var(--sc-lowest); border-radius:28px; padding:28px; border:1px solid var(--outline-variant); }
 .alt .feature { background:var(--bg); }
 .feature .ftile { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; margin-bottom:20px;
