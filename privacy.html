@@ -35,47 +35,43 @@
       <h1>Privacy Policy</h1>
       <p class="updated">Last updated: 29 December 2026</p>
 
-      <p>Paisafy ("the app") is a privacy-first personal finance tracker, published by <strong>Doorway Labs</strong> ("we", "us", "our"), the data controller responsible for this policy. This policy explains what data the app handles, where it lives, when anything leaves your device, and the choices you have.</p>
-
-      <p class="lead-note">The short version: <strong>your financial data stays on your phone by default, and the only time information leaves the device is for features you explicitly use.</strong></p>
+      <p>Paisafy ("the app") is a personal finance tracker published by <strong>Doorway Labs</strong> ("we", "us", "our"), the data controller responsible for this policy. This policy explains what data the app handles, where it lives, when anything leaves your device, and the choices you have.</p>
 
       <h2>1. Our approach to privacy</h2>
-      <p>Paisafy is <strong>offline-first and local-first</strong>. All of your accounts, transactions, transfers, budgets, bills, goals, categories, and settings are stored <strong>only on your device</strong>, in a local database (Room) and local preferences (DataStore).</p>
-      <p><strong>Doorway Labs collects nothing.</strong> We do <strong>not</strong> operate a server that collects, stores, or syncs your financial records, there is no Paisafy account to create, and we have no access to your data. We do <strong>not</strong> sell or share your data, and we use none of it for advertising or analytics.</p>
-      <p>The only time information leaves your device is when <strong>you</strong> choose to use an optional feature that needs the network, for example fetching exchange rates, downloading an on-device AI model, or saving a backup to a cloud folder you pick. In those cases the app talks directly to the relevant service, never to us. These features and the data each one sends are described in Section 3. The app otherwise works fully offline.</p>
+      <p>Your accounts, transactions, transfers, budgets, bills, goals, categories, and settings are stored <strong>on your device</strong>. There is no Paisafy account, and we do not run a server that receives your financial records, so we cannot see them.</p>
+      <p>We do not sell or share your data, and we do not use it for advertising or analytics.</p>
+      <p>Some features use the internet. Section 3 lists each one and what it sends.</p>
 
       <hr />
 
       <h2>2. Data the app stores on your device</h2>
-      <p>All of the following is created and stored locally by you, and never transmitted to us:</p>
+      <p>The app stores the following on your device:</p>
       <ul>
         <li><strong>Financial records</strong>: accounts (including type, currency, color, and balances), transactions, transfers, split payments, budgets, bills, goals, and categories.</li>
         <li><strong>App settings</strong>: default currency, theme, pinned form defaults, feature toggles, and similar preferences.</li>
-        <li><strong>Ingestion audit trail</strong>: when you enable AI ingestion (Section 3), the app keeps a local log recording the outcome of each incoming SMS or notification, so you can see why it did or didn't create a transaction. The text is kept only for the most recent alerts from the apps and senders you linked. It is never put in backups.</li>
+        <li><strong>Alert history</strong>: if you turn on automatic entry from bank alerts, a record of recent SMS messages and notifications and whether each one created a transaction. The text is kept only for the most recent alerts from the apps and senders you linked, and is not included in backups.</li>
         <li><strong>Places you paid</strong> (Android only): if you turn on "Remember where you paid" (Section 4), the location of each detected payment.</li>
         <li><strong>Receipts and files</strong> you attach to a transaction.</li>
       </ul>
-      <p>You remain in control of this data and can delete it at any time from within the app, or by uninstalling the app.</p>
+      <p>You can delete this data at any time in the app or by uninstalling it (see Section 6).</p>
 
       <hr />
 
-      <h2>3. Optional features that use the network</h2>
-      <p>These features are <strong>off until you turn them on</strong> (or you only trigger them by an explicit action). Each one is the only reason data leaves your device.</p>
-
-      <h3>3.1 AI features run on your device</h3>
-      <p>On Android, reading payment alerts, reading receipts you share, category suggestions, the AI overview, and chat all run <strong>on your phone</strong>. Your transactions, messages, receipts, and questions are not sent to Google, to us, or to any other AI service.</p>
-      <p>Some of these features need a model file, which is downloaded once when you turn them on, from <strong>GitHub</strong> (category suggestions) or <strong>Hugging Face</strong> (the Gemma model). Gemini Nano, if you choose it, is provided and updated by Android itself. These downloads contain none of your data. As with any download, the site can see your IP address.</p>
+      <h2>3. Features that use the internet</h2>
+      <h3>3.1 AI features</h3>
+      <p>On Android, AI features run on your device. This covers reading payment alerts and receipts, category suggestions, the AI overview, and chat. The content they use is processed on your phone and is not sent to us or to an AI provider.</p>
+      <p>Some of these features download a model file when you turn them on, from <strong>GitHub</strong> (category suggestions) or <strong>Hugging Face</strong> (the Gemma model). Gemini Nano is provided and updated by Android. These downloads do not include your data, but the site hosting the file can see your IP address.</p>
 
       <h3>3.2 Currency and economic data</h3>
       <ul>
-        <li><strong>Exchange rates</strong>: the app fetches public, keyless USD-based FX rates from <code>open.er-api.com</code> to convert multi-currency totals. No personal or financial data is sent; only rate data is requested.</li>
-        <li><strong>Inflation / FX-erosion data</strong>: public economic data (e.g. World Bank) is fetched to power real-return insights. The request names only the country of your currency.</li>
+        <li><strong>Exchange rates</strong>: the app downloads public exchange rates from <code>open.er-api.com</code> to convert totals between currencies. No personal or financial data is sent.</li>
+        <li><strong>Inflation data</strong>: the app downloads public inflation figures from the World Bank. The request includes only the country of your currency.</li>
       </ul>
 
       <h3>3.3 Backup and restore</h3>
       <ul>
-        <li>You can export and import a full <strong>JSON backup</strong> of your data.</li>
-        <li><strong>Automatic daily backup (Pro)</strong> writes a dated snapshot to a folder <strong>you choose once</strong> via your operating system's file picker. This can be <strong>local storage or a Google Drive folder</strong> (both are accessed through the system Documents provider, so the app does not sign in to or directly access your Google account). Backup files contain your financial data and are stored wherever you direct them; their security is governed by that storage location and provider.</li>
+        <li>You can export and import a full <strong>backup</strong> of your data.</li>
+        <li><strong>Automatic daily backup (Pro)</strong> saves a copy to a folder <strong>you choose</strong>, on your device or in a cloud service such as Google Drive. Backup files contain your financial data, and their security depends on where you store them.</li>
         <li><strong>Linked devices</strong>: if you link a second device, the app keeps a copy of your data in a folder you choose, and the second device reads it from there.</li>
         <li><strong>Saved payment locations are left out</strong> of backups and linked-device copies.</li>
       </ul>
@@ -88,44 +84,41 @@
       <hr />
 
       <h2>4. Device permissions</h2>
-      <p>The app requests permissions only to support specific features, and only on the platform where they apply:</p>
+      <p>The app asks for these permissions:</p>
       <ul>
         <li><strong>SMS / Notification access</strong> (Android only): to detect payments in incoming alerts and add them for you. Only the apps and senders you link are used to add payments.</li>
         <li><strong>Location, including in the background</strong> (Android only, off by default): to remember where you made each payment. See <a href="#location">Location data</a> below.</li>
-        <li><strong>Storage / file access</strong>: to read statements/receipts you import and to write backups to the folder you select.</li>
+        <li><strong>Storage / file access</strong>: to read files you import and to write backups to the folder you select.</li>
         <li><strong>Camera / photos</strong>: only when you choose to import or share a receipt image.</li>
       </ul>
       <p>You can revoke any permission at any time in your device settings; the related feature will simply stop working.</p>
 
       <h3 id="location">Location data</h3>
-      <p>Paisafy has an optional feature called <strong>"Remember where you paid"</strong>. It is <strong>off until you turn it on</strong>, and the app explains it and asks first. It may not be available in your version of the app yet.</p>
+      <p>Paisafy has an optional feature called <strong>"Remember where you paid"</strong>. It is <strong>off until you turn it on</strong>.</p>
       <ul>
         <li><strong>What is collected</strong>: your phone's precise location, once, when the app detects a payment going out in a bank alert. The app does not follow your movements between payments.</li>
         <li><strong>When</strong>: <strong>even when the app is closed or not in use</strong>, because bank alerts usually arrive then. This is why Android asks you to choose "Allow all the time".</li>
-        <li><strong>What it is used for</strong>: showing you where a payment was made and, with Pro, filling in the name and category when you pay at the same place again. It is never used for advertising or analytics.</li>
-        <li><strong>Where it is kept</strong>: only on your phone, with the payment. It is never sent to us, never shared or sold, and left out of backups and linked devices.</li>
+        <li><strong>What it is used for</strong>: showing you where a payment was made and, with Pro, filling in the name and category when you pay at the same place again. It is not used for advertising or analytics.</li>
+        <li><strong>Where it is kept</strong>: only on your phone, with the payment. It is not sent to us, shared, or sold, and it is not included in backups or linked devices.</li>
         <li><strong>Opening a map</strong>: if you tap to see a payment on a map, that one location is passed to your maps app (such as Google Maps), which handles it under its own policy.</li>
         <li><strong>How to delete it</strong>: turn off "Remember where you paid" in Settings. This deletes every saved location; your payments stay. Deleting a payment also deletes its location. You can also remove the permission in your phone's settings, which stops new locations being saved.</li>
       </ul>
 
       <hr />
 
-      <h2>5. Service providers and third-party services</h2>
-      <p>We do not share your data with anyone for their own purposes. The services below come into play <strong>only when you use the optional feature that requires them</strong>, and they receive only the data needed to perform that specific task, under their own terms.</p>
-      <p><strong>Independent providers (acting on their own account, under their own terms).</strong> These come into play only by your explicit action:</p>
+      <h2>5. Third-party services</h2>
+      <p>These services are used only for the features described above. Each one has its own privacy policy.</p>
       <ul>
         <li><strong>Google Play Billing</strong>: processes a Pro purchase if you make one; we do not receive your payment details.</li>
         <li><strong>Google Drive</strong>: stores your backup only if you choose a Drive folder as your backup destination.</li>
         <li><strong>open.er-api.com</strong> and public economic-data sources (e.g. World Bank) supply FX and inflation data; <strong>no personal or financial data is sent</strong> to them.</li>
-        <li><strong>GitHub</strong> and <strong>Hugging Face</strong>: supply on-device model files if you turn on a feature that needs one.</li>
+        <li><strong>GitHub</strong> and <strong>Hugging Face</strong>: supply on-device model files for features that need one.</li>
         <li><strong>Your maps app</strong>: receives a payment's location only when you tap to open it on a map.</li>
       </ul>
-      <p>We do not sell your data, we do not share it with third parties for their own use, and we do not use it for advertising.</p>
-
       <hr />
 
       <h2 id="data-deletion">6. Data retention and deletion</h2>
-      <p>Because <strong>Paisafy</strong> (by <strong>Doorway Labs</strong>) stores your data only on your device and we never receive it, you delete your data directly. There is no account to close and no request to send us.</p>
+      <p>Your <strong>Paisafy</strong> data is stored on your device, so you delete it there. <strong>Doorway Labs</strong> does not hold a copy.</p>
 
       <h3>How to delete your data in the app</h3>
       <ol>
@@ -141,7 +134,7 @@
       <ul>
         <li>All <strong>accounts</strong>, <strong>transactions</strong>, <strong>transfers</strong>, and split payments.</li>
         <li>All <strong>budgets</strong>, <strong>bills</strong>, <strong>goals</strong>, and <strong>categories</strong>.</li>
-        <li>The local <strong>ingestion audit trail</strong> and all <strong>saved payment locations</strong>.</li>
+        <li>Your <strong>alert history</strong> and all <strong>saved payment locations</strong>.</li>
       </ul>
 
       <h3>What is kept, and for how long</h3>
@@ -149,20 +142,19 @@
         <li><strong>Backup files you exported</strong> are <em>not</em> removed by in-app deletion or by uninstalling. They remain wherever you saved them (local storage or the Google Drive folder you chose) until <strong>you</strong> delete them there.</li>
         <li>Your <strong>app settings</strong> stay until you uninstall the app or clear its storage in your phone's settings.</li>
         <li>Your <strong>Pro purchase</strong> is held by Google Play, not by us; it is tied to your Google account so the unlock can be restored, and is not deleted by clearing app data.</li>
-        <li><strong>We retain nothing</strong>, because we never receive your data.</li>
       </ul>
 
       <hr />
 
       <h2>7. Your rights under GDPR (EU / UK)</h2>
       <p>If you are in the European Economic Area or the United Kingdom, you have the rights of <strong>access, rectification, erasure, restriction, portability, and objection</strong> over your personal data, and the right to lodge a complaint with your local supervisory authority.</p>
-      <p>In practice, because your financial data is stored only on your device and we never receive it, you exercise most of these rights directly: you can view, edit, export (JSON backup), and delete your data at any time within the app, or erase it entirely by uninstalling. For optional features such as saving payment locations, the <strong>legal basis</strong> for processing is your <strong>consent</strong>, given by choosing to enable and use them. You may withdraw that consent at any time by disabling the feature or revoking the related permission, with no effect on the rest of the app. For questions or any request we can assist with, contact us at the email in Section 12.</p>
+      <p>Your financial data is stored on your device, so you can view, edit, export, and delete it yourself in the app. For optional features such as saving payment locations, the <strong>legal basis</strong> for processing is your <strong>consent</strong>, given by choosing to enable and use them. You may withdraw that consent at any time by disabling the feature or revoking the related permission, with no effect on the rest of the app. For questions or any request we can assist with, contact us at the email in Section 12.</p>
 
       <hr />
 
       <h2>8. Your rights under the CCPA (California)</h2>
       <p>If you are a California resident, you have the right to <strong>know</strong> what personal information is collected and how it is used, to <strong>request deletion</strong>, and to <strong>not be discriminated against</strong> for exercising these rights.</p>
-      <p><strong>We do not sell or share your personal information</strong>, and we do not use it for cross-context behavioral advertising. We do not receive or store your financial data on our servers. It stays on your device under your control, where you can review and delete it directly. To make a request or ask a question, contact us at the email in Section 12.</p>
+      <p><strong>We do not sell or share your personal information</strong>, and we do not use it for cross-context behavioral advertising. You can review and delete your data in the app. To make a request or ask a question, contact us at the email in Section 12.</p>
 
       <hr />
 
@@ -172,7 +164,7 @@
       <hr />
 
       <h2>10. Security</h2>
-      <p>Your data is stored within your device's app-private storage, protected by your device's own security (lock screen, encryption). Because there is no central server, there is no central store of user data to breach. You are responsible for the security of any backups you export to external locations and of the device itself.</p>
+      <p>Your data is stored within your device's app-private storage, protected by your device's own security (lock screen, encryption). You are responsible for the security of any backups you export to external locations and of the device itself.</p>
 
       <hr />
 
